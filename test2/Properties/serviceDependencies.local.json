@@ -1,0 +1,14 @@
+{
+  "dependencies": {
+    "secrets1": {
+      "type": "secrets.user"
+    },
+    "mssql1": {
+      "serviceConnectorResourceId": "",
+      "secretStore": "LocalSecretsFile",
+      "resourceId": null,
+      "type": "mssql.local",
+      "connectionId": "ConnectionStrings:\"DataSource=SQL9001.site4now.net;InitialCatalog=db_aaf44c_login;UserID=db_aaf44c_login_admin;Password=baopt2004;MultipleActiveResultSets=True\""
+    }
+  }
+}
